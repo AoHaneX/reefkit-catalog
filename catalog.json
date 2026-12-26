@@ -432,7 +432,7 @@
       "portfolioPage": "jellytimer.html",
       "displayName": "JellyTimer",
       "description": "Minuteurs, chronomètre, alarmes et sessions Pomodoro avec rappels de fin de session.",
-      "status": "in-development",
+      "status": "available",
       "developmentBuilds": false,
       "icon": "jellytimer.png",
       "distribution": {
@@ -440,7 +440,7 @@
         "repository": "AoHaneX/jellytimer",
         "channel": "latest"
       },
-      "availableVersion": null,
+      "availableVersion": "1.0.0",
       "platform": {
         "os": "windows",
         "arch": "x64",
