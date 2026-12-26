@@ -1,0 +1,583 @@
+{
+  "$schema": "./catalog.schema.json",
+  "catalogVersion": 1,
+  "releaseConvention": 1,
+  "updated": "2026-12-26",
+  "publisher": "BlueShrimp (AoHane)",
+  "applications": [
+    {
+      "id": "shrimpit",
+      "portfolioPage": "shrimpit.html",
+      "displayName": "Shrimp'It",
+      "description": "Compression, conversion et agrandissement locaux d'images.",
+      "status": "available",
+      "developmentBuilds": false,
+      "icon": "shrimpit.png",
+      "distribution": {
+        "provider": "github-releases",
+        "repository": "AoHaneX/Shrimp-it",
+        "channel": "latest"
+      },
+      "availableVersion": "1.4.0",
+      "platform": {
+        "os": "windows",
+        "arch": "x64",
+        "minOsVersion": "10.0"
+      },
+      "tag": "v{version}",
+      "assets": {
+        "portable": "ShrimpIt-v{version}-win64.zip",
+        "installer": "ShrimpIt-v{version}-setup.exe",
+        "checksums": "SHA256SUMS.txt"
+      },
+      "executable": {
+        "name": "ShrimpIt.exe",
+        "relativePath": "ShrimpIt.exe"
+      },
+      "install": {
+        "types": [
+          "portable",
+          "installer"
+        ],
+        "preferred": "portable",
+        "installer": {
+          "technology": "inno-setup",
+          "appId": "{4EA00032-3707-4362-B2D3-699D21C4FA44}",
+          "silentArguments": [
+            "/VERYSILENT",
+            "/SUPPRESSMSGBOXES",
+            "/NORESTART",
+            "/CURRENTUSER"
+          ],
+          "uninstallKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{4EA00032-3707-4362-B2D3-699D21C4FA44}_is1",
+          "defaultDirectory": "%LOCALAPPDATA%\\Programs\\Shrimpit"
+        }
+      },
+      "userData": [
+        {
+          "path": "%LOCALAPPDATA%\\BlueShrimp\\Shrimpit",
+          "content": "Historique et journaux"
+        },
+        {
+          "path": "HKCU\\Software\\BlueShrimp\\Shrimpit",
+          "content": "Préférences"
+        }
+      ],
+      "requirements": [],
+      "compatibility": {
+        "firstConventionVersion": "1.1.0",
+        "legacy": [
+          {
+            "versions": {
+              "min": "1.0.0",
+              "max": "1.1.0"
+            },
+            "assets": {
+              "portable": "ShrimpIt-v{version}-Windows-Portable.zip",
+              "installer": "ShrimpIt-v{version}-Windows-Setup.exe",
+              "checksums": null
+            },
+            "executableRelativePath": "ShrimpIt.exe",
+            "integrity": "release-notes",
+            "note": "v1.0.0 et le brouillon v1.1.0 précèdent la convention : pas de SHA256SUMS.txt, empreintes SHA-256 en majuscules dans le texte de la release."
+          }
+        ]
+      }
+    },
+    {
+      "id": "manta-layers",
+      "portfolioPage": "manta-layers.html",
+      "displayName": "Manta Layers",
+      "description": "Éditeur d'images à calques local, non destructif.",
+      "status": "available",
+      "developmentBuilds": false,
+      "icon": "manta-layers.png",
+      "distribution": {
+        "provider": "github-releases",
+        "repository": "AoHaneX/manta-layers",
+        "channel": "latest"
+      },
+      "availableVersion": "1.3.0",
+      "platform": {
+        "os": "windows",
+        "arch": "x64",
+        "minOsVersion": "10.0"
+      },
+      "tag": "v{version}",
+      "assets": {
+        "portable": "MantaLayers-v{version}-win64.zip",
+        "installer": "MantaLayers-v{version}-setup.exe",
+        "checksums": "SHA256SUMS.txt"
+      },
+      "executable": {
+        "name": "MantaLayers.exe",
+        "relativePath": "MantaLayers.exe"
+      },
+      "install": {
+        "types": [
+          "portable",
+          "installer"
+        ],
+        "preferred": "portable",
+        "installer": {
+          "technology": "inno-setup",
+          "appId": "{A45B9C86-92FC-4E16-816E-068F492BA26A}",
+          "silentArguments": [
+            "/VERYSILENT",
+            "/SUPPRESSMSGBOXES",
+            "/NORESTART",
+            "/CURRENTUSER"
+          ],
+          "uninstallKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{A45B9C86-92FC-4E16-816E-068F492BA26A}_is1",
+          "defaultDirectory": "%LOCALAPPDATA%\\Programs\\Manta Layers"
+        }
+      },
+      "userData": [
+        {
+          "path": "%LOCALAPPDATA%\\MantaLayers",
+          "content": "Modèles, polices importées, modèles d'IA, journaux et récupération"
+        },
+        {
+          "path": "HKCU\\Software\\Blue Shrimp\\Manta Layers",
+          "content": "Réglages"
+        }
+      ],
+      "requirements": [],
+      "compatibility": {
+        "firstConventionVersion": "1.0.1",
+        "legacy": [
+          {
+            "versions": {
+              "min": "1.0.0",
+              "max": "1.0.0"
+            },
+            "assets": {
+              "portable": "MantaLayers-{version}-Windows-Portable.zip",
+              "installer": "MantaLayers-{version}-Setup.exe",
+              "checksums": "SHA256SUMS.txt"
+            },
+            "executableRelativePath": "MantaLayers/MantaLayers.exe",
+            "integrity": "checksums-file",
+            "note": "v1.0.0 précède la convention : nom sans « v », exécutable dans un dossier MantaLayers/ de l'archive."
+          }
+        ]
+      }
+    },
+    {
+      "id": "narwhave",
+      "portfolioPage": "reefkit.html",
+      "displayName": "Narwhave",
+      "description": "Éditeur audio local, léger et non destructif.",
+      "status": "in-development",
+      "developmentBuilds": false,
+      "icon": "narwhave.png",
+      "distribution": {
+        "provider": "github-releases",
+        "repository": "AoHaneX/narwhave",
+        "channel": "latest"
+      },
+      "availableVersion": null,
+      "platform": {
+        "os": "windows",
+        "arch": "x64",
+        "minOsVersion": "10.0"
+      },
+      "tag": "v{version}",
+      "assets": {
+        "portable": "Narwhave-v{version}-win64.zip",
+        "installer": "Narwhave-v{version}-setup.exe",
+        "checksums": "SHA256SUMS.txt"
+      },
+      "executable": {
+        "name": "Narwhave.exe",
+        "relativePath": "Narwhave.exe"
+      },
+      "install": {
+        "types": [
+          "portable",
+          "installer"
+        ],
+        "preferred": "portable",
+        "installer": {
+          "technology": "inno-setup",
+          "appId": "{C3059925-8088-4A7C-851D-4ED62D7F41B9}",
+          "silentArguments": [
+            "/VERYSILENT",
+            "/SUPPRESSMSGBOXES",
+            "/NORESTART",
+            "/CURRENTUSER"
+          ],
+          "uninstallKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{C3059925-8088-4A7C-851D-4ED62D7F41B9}_is1",
+          "defaultDirectory": "%LOCALAPPDATA%\\Programs\\Narwhave"
+        }
+      },
+      "userData": [
+        {
+          "path": "%LOCALAPPDATA%\\Narwhave",
+          "content": "Cache audio et journaux"
+        },
+        {
+          "path": "HKCU\\Software\\BlueShrimp\\Narwhave",
+          "content": "Préférences"
+        }
+      ],
+      "requirements": [
+        {
+          "type": "external-program",
+          "name": "FFmpeg",
+          "required": true,
+          "bundled": true,
+          "detection": [
+            "env:NARWHAVE_FFMPEG",
+            "app:ffmpeg\\ffmpeg.exe",
+            "app:ffmpeg\\bin\\ffmpeg.exe",
+            "path:ffmpeg.exe"
+          ],
+          "note": "Livré dans ffmpeg\\ à côté de Narwhave.exe (build LGPL de BtbN, packaging/ffmpeg.json). Les autres emplacements servent seulement à une build -NoFFmpeg.",
+          "license": "LGPL-3.0-or-later",
+          "version": "n9.0.2-39-g7adfbe40dc"
+        }
+      ],
+      "compatibility": {
+        "firstConventionVersion": "0.3.0",
+        "legacy": []
+      }
+    },
+    {
+      "id": "squidlink",
+      "portfolioPage": "reefkit.html",
+      "displayName": "SquidLink",
+      "description": "Comparaison, synchronisation et sauvegarde de dossiers, avec un aperçu des copies, remplacements et suppressions avant de les appliquer.",
+      "status": "in-development",
+      "developmentBuilds": false,
+      "icon": "squidlink.png",
+      "distribution": {
+        "provider": "github-releases",
+        "repository": "AoHaneX/squidlink",
+        "channel": "latest"
+      },
+      "availableVersion": null,
+      "platform": {
+        "os": "windows",
+        "arch": "x64",
+        "minOsVersion": "10.0"
+      },
+      "tag": "v{version}",
+      "assets": {
+        "portable": "SquidLink-v{version}-win64.zip",
+        "installer": "SquidLink-v{version}-setup.exe",
+        "checksums": "SHA256SUMS.txt"
+      },
+      "executable": {
+        "name": "SquidLink.exe",
+        "relativePath": "SquidLink.exe"
+      },
+      "install": {
+        "types": [
+          "portable",
+          "installer"
+        ],
+        "preferred": "portable",
+        "installer": {
+          "technology": "inno-setup",
+          "appId": "{98B17B69-4516-4468-A131-1F4C2B4FA211}",
+          "silentArguments": [
+            "/VERYSILENT",
+            "/SUPPRESSMSGBOXES",
+            "/NORESTART",
+            "/CURRENTUSER"
+          ],
+          "uninstallKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{98B17B69-4516-4468-A131-1F4C2B4FA211}_is1",
+          "defaultDirectory": "%LOCALAPPDATA%\\Programs\\SquidLink"
+        }
+      },
+      "userData": [
+        {
+          "path": "%LOCALAPPDATA%\\SquidLink",
+          "content": "Links, historique, résultats d'analyse et journaux"
+        },
+        {
+          "path": "<racine de chaque côté>\\.squidlink",
+          "content": "Quarantaine et versions protégées, sur vos disques"
+        }
+      ],
+      "requirements": [],
+      "compatibility": {
+        "firstConventionVersion": "0.1.0",
+        "legacy": []
+      }
+    },
+    {
+      "id": "coralpick",
+      "portfolioPage": "coralpick.html",
+      "displayName": "CoralPick",
+      "description": "Prélevez des couleurs à l’écran, copiez leurs codes HEX ou RVB et composez des palettes.",
+      "status": "available",
+      "developmentBuilds": false,
+      "icon": "coralpick.png",
+      "distribution": {
+        "provider": "github-releases",
+        "repository": "AoHaneX/coralpick",
+        "channel": "latest"
+      },
+      "availableVersion": "1.1.0",
+      "platform": {
+        "os": "windows",
+        "arch": "x64",
+        "minOsVersion": "10.0.19041"
+      },
+      "tag": "v{version}",
+      "assets": {
+        "portable": "CoralPick-v{version}-win64.zip",
+        "installer": "CoralPick-v{version}-setup.exe",
+        "checksums": "SHA256SUMS.txt"
+      },
+      "executable": {
+        "name": "CoralPick.exe",
+        "relativePath": "CoralPick.exe"
+      },
+      "install": {
+        "types": [
+          "portable",
+          "installer"
+        ],
+        "preferred": "portable",
+        "installer": {
+          "technology": "inno-setup",
+          "appId": "{E2EF4EFE-3639-4EBC-84D7-753BD385D9AF}",
+          "silentArguments": [
+            "/VERYSILENT",
+            "/SUPPRESSMSGBOXES",
+            "/NORESTART",
+            "/CURRENTUSER"
+          ],
+          "uninstallKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{E2EF4EFE-3639-4EBC-84D7-753BD385D9AF}_is1",
+          "defaultDirectory": "%LOCALAPPDATA%\\Programs\\CoralPick"
+        }
+      },
+      "userData": [
+        {
+          "path": "%LOCALAPPDATA%\\BlueShrimp\\CoralPick",
+          "content": "Préférences, favoris, palettes et historique des couleurs."
+        }
+      ],
+      "requirements": [],
+      "compatibility": {
+        "firstConventionVersion": "1.0.0",
+        "legacy": []
+      }
+    },
+    {
+      "id": "octotap",
+      "portfolioPage": "octotap.html",
+      "displayName": "OctoTap",
+      "description": "Automatisation locale et contrôlable des clics et des touches, avec arrêt d'urgence.",
+      "status": "available",
+      "developmentBuilds": false,
+      "icon": "octotap.png",
+      "distribution": {
+        "provider": "github-releases",
+        "repository": "AoHaneX/octotap",
+        "channel": "latest"
+      },
+      "availableVersion": "1.0.0",
+      "platform": {
+        "os": "windows",
+        "arch": "x64",
+        "minOsVersion": "10.0.19041"
+      },
+      "tag": "v{version}",
+      "assets": {
+        "portable": "OctoTap-v{version}-win64.zip",
+        "installer": "OctoTap-v{version}-setup.exe",
+        "checksums": "SHA256SUMS.txt"
+      },
+      "executable": {
+        "name": "OctoTap.exe",
+        "relativePath": "OctoTap.exe"
+      },
+      "install": {
+        "types": [
+          "portable",
+          "installer"
+        ],
+        "preferred": "portable",
+        "installer": {
+          "technology": "inno-setup",
+          "appId": "{8F218C98-A9A5-4202-998B-9B01AF2240D9}",
+          "silentArguments": [
+            "/VERYSILENT",
+            "/SUPPRESSMSGBOXES",
+            "/NORESTART",
+            "/CURRENTUSER"
+          ],
+          "uninstallKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{8F218C98-A9A5-4202-998B-9B01AF2240D9}_is1",
+          "defaultDirectory": "%LOCALAPPDATA%\\Programs\\OctoTap"
+        }
+      },
+      "userData": [
+        {
+          "path": "%LOCALAPPDATA%\\BlueShrimp\\OctoTap",
+          "content": "Réglages, profils AutoTap, macros, planifications, historique des exécutions (compteurs seulement, jamais le texte saisi) et journal (états et sources, jamais les touches)."
+        }
+      ],
+      "requirements": [],
+      "compatibility": {
+        "firstConventionVersion": "1.0.0",
+        "legacy": []
+      }
+    },
+    {
+      "id": "jellytimer",
+      "portfolioPage": "jellytimer.html",
+      "displayName": "JellyTimer",
+      "description": "Minuteurs, chronomètre, alarmes et sessions Pomodoro avec rappels de fin de session.",
+      "status": "in-development",
+      "developmentBuilds": false,
+      "icon": "jellytimer.png",
+      "distribution": {
+        "provider": "github-releases",
+        "repository": "AoHaneX/jellytimer",
+        "channel": "latest"
+      },
+      "availableVersion": null,
+      "platform": {
+        "os": "windows",
+        "arch": "x64",
+        "minOsVersion": "10.0.19041"
+      },
+      "tag": "v{version}",
+      "assets": {
+        "portable": "JellyTimer-v{version}-win64.zip",
+        "installer": "JellyTimer-v{version}-setup.exe",
+        "checksums": "SHA256SUMS.txt"
+      },
+      "executable": {
+        "name": "JellyTimer.exe",
+        "relativePath": "JellyTimer.exe"
+      },
+      "install": {
+        "types": [
+          "portable",
+          "installer"
+        ],
+        "preferred": "portable",
+        "installer": {
+          "technology": "inno-setup",
+          "appId": "{6CBE0493-0B43-4F21-8BD2-0EA1B35FBF4D}",
+          "silentArguments": [
+            "/VERYSILENT",
+            "/SUPPRESSMSGBOXES",
+            "/NORESTART",
+            "/CURRENTUSER"
+          ],
+          "uninstallKey": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{6CBE0493-0B43-4F21-8BD2-0EA1B35FBF4D}_is1",
+          "defaultDirectory": "%LOCALAPPDATA%\\Programs\\JellyTimer"
+        }
+      },
+      "userData": [
+        {
+          "path": "%LOCALAPPDATA%\\BlueShrimp\\JellyTimer",
+          "content": "Alarmes, programmes, bibliothèque de sons importés, préférences, minuteurs actifs et historique."
+        },
+        {
+          "path": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run (valeur JellyTimer)",
+          "content": "Lancement au démarrage, seulement s'il est activé ; retiré par la désinstallation."
+        }
+      ],
+      "requirements": [],
+      "compatibility": {
+        "firstConventionVersion": "1.0.0",
+        "legacy": []
+      }
+    },
+    {
+      "id": "reefkit-tools",
+      "portfolioPage": "reefkit-tools.html",
+      "displayName": "ReefKit Tools",
+      "icon": "reefkit-tools.png",
+      "description": "Outil sans interface : une ligne de commande et un serveur MCP locaux qui permettent à vos assistants IA, ou à vous-même dans un terminal, d'utiliser les applications ReefKit déjà installées.",
+      "status": "available",
+      "kind": "tool",
+      "compatibleApps": [
+        "shrimpit",
+        "octotap",
+        "coralpick"
+      ],
+      "developmentBuilds": false,
+      "distribution": {
+        "provider": "github-releases",
+        "repository": "AoHaneX/ReefKit-Tools",
+        "channel": "latest"
+      },
+      "availableVersion": "1.2.0",
+      "platform": {
+        "os": "windows",
+        "arch": "x64",
+        "minOsVersion": "10.0"
+      },
+      "tag": "v{version}",
+      "assets": {
+        "portable": "ReefKitTools-v{version}-win64.zip",
+        "installer": null,
+        "checksums": "SHA256SUMS.txt"
+      },
+      "executable": {
+        "name": "reefkit-tools.exe",
+        "relativePath": "reefkit-tools.exe"
+      },
+      "install": {
+        "types": [
+          "portable"
+        ],
+        "preferred": "portable"
+      },
+      "userData": [
+        {
+          "path": "%LOCALAPPDATA%\\ReefKit\\Tools",
+          "content": "Configuration, journaux et macros générées"
+        }
+      ],
+      "requirements": [],
+      "compatibility": {
+        "firstConventionVersion": "0.1.0",
+        "legacy": []
+      }
+    }
+  ],
+  "revision": 2,
+  "icons": {
+    "coralpick.png": {
+      "sha256": "219f58b6ee0dca6aca7ea070b6a80bb16fe0da08dd7494381aa84a2e829ec893",
+      "size": 59520
+    },
+    "jellytimer.png": {
+      "sha256": "1c8bdde39be642e2163ea8970918e84d3e65f7ebb2a3f68e054c5fcf57c4df38",
+      "size": 51500
+    },
+    "manta-layers.png": {
+      "sha256": "e3f7eebf1eaea69a571d73146bcfe85bb7f4df60f91df69733ddf3001738d183",
+      "size": 27610
+    },
+    "narwhave.png": {
+      "sha256": "c90d62330a30db34d001cfa2852a1e3beff95ed647230fc622ed953cd0cef893",
+      "size": 43424
+    },
+    "octotap.png": {
+      "sha256": "6c6b43c7865c36fa1ba3bf1aaaf922ad4da80279c2fd7f495385dcf2fff35d25",
+      "size": 79361
+    },
+    "reefkit-tools.png": {
+      "sha256": "fe349074035f30c4e6a39427dd644dc5230c97fc86941fe8416a28daeb4d96f0",
+      "size": 142749
+    },
+    "shrimpit.png": {
+      "sha256": "985e92ee0edcbad29209a07fbc93781183d2068d51eea587220dc61f73dd2969",
+      "size": 34648
+    },
+    "squidlink.png": {
+      "sha256": "0c4bee824d5924f8aeb27c24ba19cecb5d7ba2382ea7d01f24114864704b13d5",
+      "size": 2792
+    }
+  }
+}
