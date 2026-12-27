@@ -1,5 +1,5 @@
 {
   "keyId": "reefkit-2026",
   "algorithm": "ed25519",
-  "signature": "ThZcqBHrWhx/1qZx6a9pFNYwQF7wNcfqwv5SYY62B2EBlakZbZwNGAepahRpYQDoUNbDlIfbLvTPydNvUWa3Dw=="
+  "signature": "BJxR79yuynFWvxeK9RDY6oXQyVhzehajLIpXPIRd6crZjXaPzd/UEtcpWtR2UCc+4fc3fBk3ziUO0jeT/TwmDg=="
 }
