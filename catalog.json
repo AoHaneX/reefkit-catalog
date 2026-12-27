@@ -493,7 +493,7 @@
     },
     {
       "id": "sardiping",
-      "portfolioPage": "reefkit.html",
+      "portfolioPage": "sardiping.html",
       "displayName": "SardiPing",
       "description": "Surveillance locale de votre connexion Internet : latence, pertes, coupures, débit et consommation par application.",
       "features": [
@@ -619,7 +619,7 @@
       }
     }
   ],
-  "revision": 4,
+  "revision": 5,
   "icons": {
     "coralpick.png": {
       "sha256": "219f58b6ee0dca6aca7ea070b6a80bb16fe0da08dd7494381aa84a2e829ec893",
