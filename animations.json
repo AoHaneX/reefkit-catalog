@@ -1,0 +1,32 @@
+{
+  "animationsVersion": 1,
+  "interactions": {
+    "sardiping/default": {
+      "effect": "movie",
+      "mode": "random",
+      "stage": 3,
+      "movies": [
+        {
+          "file": "sardiping-show-1.webp",
+          "ms": 5200
+        },
+        {
+          "file": "sardiping-show-2.webp",
+          "ms": 5200
+        }
+      ]
+    }
+  },
+  "files": {
+    "sardiping-show-1.webp": {
+      "sha256": "42fae073c87c608eb77ecf05128fddeb44c582e097070da0a99738443e70c5ef",
+      "size": 1221546
+    },
+    "sardiping-show-2.webp": {
+      "sha256": "6107660dc8f261b5d8105f2cb21e2eb666450965cc757aac736ba2f7906f9cf2",
+      "size": 1269952
+    }
+  },
+  "updated": "2026-12-31",
+  "revision": 7
+}
